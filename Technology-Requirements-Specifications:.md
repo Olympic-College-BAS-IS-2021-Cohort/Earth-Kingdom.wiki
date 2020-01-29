@@ -19,7 +19,9 @@ Will be using MariaDB because it’s already packaged into XAMPP.
 To be able to edit and retrieve bio profiles, information will be kept in the database.
 To be able to sign in as admin, credentials will be kept in the database as well. This table will be hashed for security.
 When signed in, a form option will appear on the page to be able to query, delete, edit and add records to the database (for bio info). 
+
 Hosting/Source
+
 We will be using AWS as our website hosting service
 As a cloud provider Amazon provides reliability 
 Amazon also provides some security through private repositories
