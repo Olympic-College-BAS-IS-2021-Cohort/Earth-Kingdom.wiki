@@ -1,12 +1,12 @@
 Technology Requirements Specifications:
 
-System must be secure so no unauthorized users can edit the website
-Admins must have access to editing properties of the website
-Must be easy to manage and maneuver
-Must make website as ADA compliant as possible (At least 85% ADA compliant)
-No dead code
+System must be secure so no unauthorized users can edit the website.  
+Admins must have access to editing properties of the website.  
+Must be easy to manage and maneuver.  
+Must make website as ADA compliant as possible (At least 85% ADA compliant).  
+No dead code.  
 
-Front End/Back End
+Front End/Back End.  
 
 Languages used will be HTML, CSS, JavaScript, PHP, and SQL.
 Will use a combination of frameworks, including Bootstrap and XAMPP.
